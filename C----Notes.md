@@ -6,6 +6,8 @@ Unlike java a static variable need to be initialized outside the class also (in 
 ```
 const int a = 32;
 ```
+Manipulators in C++  
+iomanip setw(4) -> right justify  
 # String
 
 Change character at ith position  
