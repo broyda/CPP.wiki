@@ -14,3 +14,5 @@ Change character at ith position
 ```
 s.at(i) = 'X' 
 ```
+
+Malloc -> Allocates memory in heap  
