@@ -20,3 +20,4 @@ Malloc -> Allocates memory in heap
 # Pointers
 char* s = "hello" -> creates string in heap  
 null -> nullptr in C++  
+str.rfind -> index of first occurance from the right
