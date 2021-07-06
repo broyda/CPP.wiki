@@ -16,3 +16,7 @@ s.at(i) = 'X'
 ```
 
 Malloc -> Allocates memory in heap  
+
+# Pointers
+char* s = "hello" -> creates string in heap  
+null -> nullptr in C++  
