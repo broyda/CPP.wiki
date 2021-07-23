@@ -15,7 +15,7 @@ customized compare passed inside STL functions
 ```
 
 ## Set
-Unlike Vectors, Set preserves insertion order.  
+Unlike Vectors, Set preserves insertion order. Duplicates are not allowed in a set. 
 ```C++
 void setDemo() {
     set<int> s;
@@ -28,6 +28,8 @@ void setDemo() {
     for (auto num : s) {
         cout << num << " ";
     }
+    // Delete an element from the set
+    s.erase(13);
 }
 ```
 **Output**
@@ -37,16 +39,18 @@ void setDemo() {
 
 2. Checks existence of element in the Set
 ```C++
-bool isElementPresent(set<int> s, int val) {
-    auto it = s.find(val);
-    // 2. Checks if the element exist. If iterator equals s.end(), element is not present
+// Complexity: log(n)
+int lowestElementGreaterThan(set<int> s, 
+                             int val, 
+                             bool strictlyGreaterThan) {
+    // Checks if the element exist. If iterator equals s.end(), element is not present
+    auto it = strictlyGreaterThan ? s.upper_bound(val) : s.lower_bound(val);
     if (it == s.end()) {
-        cout << "Element " << val << " is not present" << endl;
-        return false;
-    } else {
-        cout << "Element " << *it << " is present" << endl;
-        return true;
+        cout << "Element does not exist " << endl;
+        return -999;
     }
+    cout << *it << endl;
+    return *it;
 }
 ```
 
