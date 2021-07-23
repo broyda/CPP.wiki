@@ -77,10 +77,28 @@ void mapDemo() {
 }
 ```
 
+
+2. Printing data contained a deeply nested map
+```C++
+map<string, pair<string, string>> myMap;
+    myMap["x"] = {"1", "2"};
+    myMap["y"] = {"3", "4"};
+
+    for (auto [k, v] : myMap) {
+        cout << "m[" << k << "] = (" << v.first << ", " << v.second << ") " << endl;
+    }
+```
 **Output**
 ```
--100 -12 1 13 15 
+m[x] = (1, 2)
+m[y] = (3, 4)
 ```
+
+
+
+
+
+
 
 
 
