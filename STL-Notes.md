@@ -53,6 +53,52 @@ int lowestElementGreaterThan(set<int> s,
     return *it;
 }
 ```
+# Maps
+
+1. Insert and print the elements in a map
+```C++
+void mapDemo() {
+    map<int, int> m;
+    m[1] = 100;
+    m[2] = 200;
+    m[13331] = 600;
+
+    map<char, int> ch;
+    string s = "hello world";
+
+    for (char c : s) {
+        ch[c]++;
+    }
+    for (auto elem : ch) {
+        cout << elem.first << " - " << elem.second << "\n";
+    }
+    cout << ch['h'] << endl;
+    cout << ch['s'] << endl;
+}
+```
+
+**Output**
+```
+-100 -12 1 13 15 
+```
 
 
 
+
+
+
+
+
+
+
+
+
+--------------------------------------------  
+```C++
+
+```
+
+**Output**
+```
+-100 -12 1 13 15 
+```
