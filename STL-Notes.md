@@ -14,6 +14,12 @@ customized compare passed inside STL functions
 
 ```
 
+
+## Vectors
+## Vectors
+Pre-fill constructor
+
+
 ## Set
 Unlike Vectors, Set preserves insertion order. Duplicates are not allowed in a set. 
 ```C++
