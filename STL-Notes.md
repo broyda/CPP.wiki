@@ -100,7 +100,35 @@ m[x] = (1, 2)
 m[y] = (3, 4)
 ```
 
+3. Sort the values in descending order.
 
+```C++
+bool cmp(pair<int, int>& a,
+         pair<int, int>& b)
+{
+    return a.second > b.second;
+}
+  
+void sort(map<int, int>& M) {
+    vector<pair<int, int> > A;
+  
+    for (auto& it : M) {
+        A.push_back(it);
+    }
+  
+    sort(A.begin(), A.end(), cmp);
+    /*for (auto& it : A) {
+  
+        cout << it.first << ' '
+             << it.second << endl;
+    }*/
+}
+```
+
+**Output**
+```
+
+```
 
 
 
