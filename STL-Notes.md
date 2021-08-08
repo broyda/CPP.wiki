@@ -18,6 +18,12 @@ customized compare passed inside STL functions
 ## Vectors
 ## Vectors
 Pre-fill constructor
+```C++
+// Creates a vector of size 10 and prefills all 10 places with a value 3.
+vector<int> v{10, 3} 
+
+
+```
 
 
 ## Set
