@@ -21,3 +21,13 @@ Malloc -> Allocates memory in heap
 char* s = "hello" -> creates string in heap  
 null -> nullptr in C++  
 str.rfind -> index of first occurance from the right
+
+
+# Operator overloading
+```C++
+int operator[] (int i) {
+   return arr[i]
+}
+
+
+```
