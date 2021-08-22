@@ -30,7 +30,8 @@ int operator[] (int i) {
 }
 ```
 
-# Constant function  -cannot modify data members of the class inside it. If the function argument is const instead, then you cannot modify that specific argument.
+# Constant function  
+Cannot modify data members of the class inside it. If the function argument is const instead, then you cannot modify that specific argument.
 ```C++
 int doSomething(int i) const{
    return arr[i]
