@@ -28,6 +28,11 @@ str.rfind -> index of first occurance from the right
 int operator[] (int i) {
    return arr[i]
 }
+```
 
-
+# Constant function  -cannot modify data members of the class inside it. If the function argument is const instead, then you cannot modify that specific argument.
+```C++
+int doSomething(int i) const{
+   return arr[i]
+}
 ```
