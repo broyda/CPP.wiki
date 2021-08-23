@@ -39,4 +39,10 @@ int doSomething(int i) const{
 ```
 
 # swap function
-swap(a[i], a[j]) and not swap(n, m)
+```C++
+swap(a[i], a[j]) 
+```
+and not 
+```C++
+swap(n, m)
+```
