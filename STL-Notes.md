@@ -26,6 +26,18 @@ vector<int> v{10, 3}
 ```
 
 
+# Print elements in a vector
+```C++
+void print(vector<int> const &a) {
+   cout << "The vector elements are : ";
+   for (int i = 0; i < a.size(); i++) {
+        cout << a.at(i) << ' ';
+   }
+   cout << endl;
+}
+```
+
+
 ## Set
 Unlike Vectors, Set preserves insertion order. Duplicates are not allowed in a set. 
 ```C++
