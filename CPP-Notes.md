@@ -38,4 +38,5 @@ int doSomething(int i) const{
 }
 ```
 
-#swap(a[i], a[j]) and not swap(n, m)
+#swap function
+swap(a[i], a[j]) and not swap(n, m)
