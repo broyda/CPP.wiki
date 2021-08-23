@@ -37,3 +37,5 @@ int doSomething(int i) const{
    return arr[i]
 }
 ```
+
+#swap(a[i], a[j]) and not swap(n, m)
