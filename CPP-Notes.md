@@ -46,3 +46,13 @@ and not
 ```C++
 swap(n, m)
 ```
+
+# sort an array in ascending order (default behavior)
+```C++
+sort(arr, arr + n);
+```
+
+# sort an array in descending order
+```C++
+sort(arr, arr + n, greater<int>());
+```
