@@ -13,7 +13,12 @@ next_permutation
 customized compare passed inside STL functions
 
 ```
-
+## Strings
+Convert int to string
+```c++
+int i = 10;
+to_string(i);
+```
 
 ## Vectors
 ## Vectors
