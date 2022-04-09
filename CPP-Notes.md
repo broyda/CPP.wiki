@@ -56,3 +56,17 @@ sort(arr, arr + n);
 ```C++
 sort(arr, arr + n, greater<int>());
 ```
+
+# Minimum of ANY number in an array. Use the parenthesis ({})
+```C++
+min({a[i], a[i+1], a[i+2], a[i+3]})
+```
+and not
+```C++
+min(a[i], a[i+1], a[i+2], a[i+3])
+```
+
+# Write
+```C++
+Code here
+```
