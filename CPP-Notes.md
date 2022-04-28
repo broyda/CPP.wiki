@@ -66,7 +66,14 @@ and not
 min(a[i], a[i+1], a[i+2], a[i+3])
 ```
 
-# Write
+# Read multiple bits of standard input
 ```C++
-Code here
+int sum, n;
+cin >> sum >> n;
+
+```
+
+# T
+```C++
+
 ```
