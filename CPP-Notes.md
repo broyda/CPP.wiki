@@ -11,8 +11,15 @@ iomanip setw(4) -> right justify
 # String
 
 Change character at ith position  
-```
+```c++
 s.at(i) = 'X' 
+```
+
+Loop through all character in a string
+```c++
+for (auto c: s) {
+  cout << c << endl;
+}
 ```
 
 Malloc -> Allocates memory in heap  
