@@ -162,6 +162,42 @@ void sort(map<int, int>& M) {
 
 
 
+# Wrappers around lower_bound and upper_bound functions:
+
+```C++
+int eqOrgt(vector<int> a, int val) {
+	auto low = lower_bound(a.begin(), a.end(), val);
+
+	if (low != a.end()) {
+		return low - a.begin();	
+	}
+	return -1;	
+}
+
+int gt(vector<int> a, int val) {
+	auto high = upper_bound(a.begin(), a.end(), val);
+
+	if (high != a.end()) {
+		return high - a.begin();	
+	}
+	return -1;	
+}
+```
+
+# Print Deque
+
+```C++
+
+void showdq(deque<int> g)
+{
+    if (g.size() == 0) return;
+    deque<int>::iterator it;
+    for (it = g.begin(); it != g.end(); ++it)
+        cerr << '\t' << *it;
+    cerr << '\n';
+}
+```
+
 
 
 
