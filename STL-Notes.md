@@ -197,7 +197,10 @@ void showdq(deque<int> g)
     cerr << '\n';
 }
 ```
-
+# Last element of a set
+```C++
+*my_set.rbegin() 
+```
 
 
 
