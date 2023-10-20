@@ -21,14 +21,20 @@ to_string(i);
 ```
 
 ## Vectors
-## Vectors
 Pre-fill constructor
 ```C++
 // Creates a vector of size 10 and prefills all 10 places with a value 3.
 vector<int> v{10, 3} 
-
-
 ```
+
+Why is resize(n) important?  
+```C++
+vector<int> g;
+g.resize(n);
+g[2].push_back(something);
+```
+Without resize(...), the vector looks like []  
+With resize(...), the vector will have n slots [[] [] [] [] [] []] and therefore, the push_back() at the 2nd index will work.  
 
 
 # Print elements in a vector
