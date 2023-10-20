@@ -36,7 +36,10 @@ g[2].push_back(something);
 Without resize(...), the vector looks like []  
 With resize(...), the vector will have n slots [  [] [] [] [] [] []  ] and therefore, the push_back() at the 2nd index will work.  
 
-
+Assign default value
+```C++
+v.assign(n, 1);
+```
 # Print elements in a vector
 ```C++
 void print(vector<int> const &a) {
