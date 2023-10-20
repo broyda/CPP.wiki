@@ -34,7 +34,7 @@ g.resize(n);
 g[2].push_back(something);
 ```
 Without resize(...), the vector looks like []  
-With resize(...), the vector will have n slots [[] [] [] [] [] []] and therefore, the push_back() at the 2nd index will work.  
+With resize(...), the vector will have n slots [  [] [] [] [] [] []  ] and therefore, the push_back() at the 2nd index will work.  
 
 
 # Print elements in a vector
